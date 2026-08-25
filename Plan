@@ -1,0 +1,38 @@
+Nama aplikasi = XeonCalc
+untuk lgoo aplikasi dan icon nya ada di \image\logo.png
+Bahasa pemrograman = C++ with OOP and MVC + GUI(lvgl)
+
+jadi saya mau nanti aplikasi ini berisi gui juga..
+
+sebelum saya bahas lebih dalam, jadi saya mau membahas design nya terlebih dahulu yaa..
+Untuk design nya, saya lebih suka yang bernuansa gelap dan merah, identik dengan kalkulator..
+nah, kurang lebih untuk design kalkulator nya itu sama saja, seperti kalkulator windows pada umunmnya..
+tapi yang membedakan, disini ada banyak fitur, seperti untuk Kimia, fisika, geografi, dan mata uang (untuk mata uang ini, kalau bisa anda bisa menggunakan API dari biro pusat statistik)
+saya rasa anda sudah cukup paham tentang apa yang harus di lakukan
+buatlah design nya menjadi responsif seperti aplikasi microsoft
+
+
+Oke lanjut untuk backend dan pemrograman nya, gunakan pola mvc dan oop, jangan sampai bertentangan dengan pola yang sudah di tetapkan
+untuk lvgl nya juga sudah saya siapkan di /lvgl
+lanjut, tambahkan menu pengaturan juga untuk user bisa mengatur refrensi nya..
+untuk font, gunakan bawaan windows..
+lalu, tambahkan juga beberapa fitur matematika tingkat dewa, seperti kalkulator ilmiah, bisa matriks, vektor, dan lain lain, saya serahkan anda yang lebih ahli
+
+oke next, kita bahas untuk fitur nya, 
+jadi untuk fitur nya ada beberapa kategori, yaitu:
+1. Kalkulator standar (seperti kalkulator windows)
+2. Kalkulator ilmiah (bisa matriks, vektor, dan lain lain, saya serahkan anda yang lebih ahli)
+3. Kalkulator kimia (bisa menghitung stoikiometri, mol, dan lain lain)
+4. Kalkulator fisika (bisa menghitung usaha, gaya, dan lain lain)
+5. Kalkulator geografi (bisa menghitung jarak, luas, dan lain lain)
+6. Kalkulator mata uang (bisa menggunakan API dari biro pusat statistik)
+
+tolong lakukan riset kecil kecilan untuk mendapatkan design yang terbaik, dan jangan lupa cari inspirasi terbaik dari kalkulator lain
+
+buatlah juga build.bat nya juga untuk compile program nya beserta dependensi yang anda perlukan..
+
+
+serta di akhir project ini ( ketika sudah selesai dan maksimal )
+buatlah setup.iss nya yang powerfull dan profesional, buat sekeren mungkin, pokok nya jangan sampai mengecewakan
+
+

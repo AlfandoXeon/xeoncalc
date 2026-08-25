@@ -1,0 +1,14 @@
+# Build directories & objects
+obj/
+bin/test_models.exe
+test_out.txt
+*.o
+*.a
+
+# Editor & OS files
+.vscode/
+.idea/
+*.suo
+*.user
+Thumbs.db
+Desktop.ini
